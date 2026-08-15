@@ -8,6 +8,9 @@ import controlLanding from '../assets/project03/control-landing.png';
 import controlOrder from '../assets/project03/control-order.png';
 import variantLanding from '../assets/project03/variant-landing.png';
 import variantOrder from '../assets/project03/variant-order.png';
+import graphImg from '../assets/project01/graph.png';
+import dataImg from '../assets/project01/data.png';
+import productSelectionImg from '../assets/project01/product-selection.png';
 
 export default function PortfolioPage() {
   return (
@@ -31,9 +34,9 @@ export default function PortfolioPage() {
           solutionDescription="I built a multi-tier analytics platform that consolidates performance data across every product, platform, and campaign the company runs — conversions, spend, revenue, profit, and AOV, all in one place. What used to be a multi-tab manual exercise is now a few clicks, giving the entire team instant visibility at both the brand and product level, with flexible time-range comparisons to spot trends the moment they emerge. I've since extended it to break out conversion sources by channel (Amazon vs. website), so the team can see how campaigns are actually driving sales across channels and make smarter budget and strategy decisions."
           slides={[
             { type: 'text' },
-            { type: 'image', src: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/695d806f98fa6c3734373117/49ca26e05_Screenshot2026-01-06222353.png', alt: 'Portfolio Performance Overview', icon: 'fa-image', caption: 'Trend Reversal Detection: Visualizing portfolio-wide Revenue vs. Orders to spot efficiency gaps immediately.' },
-            { type: 'image', src: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/695d806f98fa6c3734373117/05a253700_Untitled.jpg', alt: 'Portfolio Analysis Dashboard', icon: 'fa-table', bgGray: true, caption: 'Portfolio Command Center: Aggregated view of $61M+ revenue and profit margins across 400+ products.' },
-            { type: 'image', src: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/695d806f98fa6c3734373117/01d75aa87_Untitled1.jpg', alt: 'Product Selection View', icon: 'fa-chart-line', caption: 'Granular SKU Management: The interface for selecting and isolating specific products from the catalog for deep-dive analysis.' },
+            { type: 'image', src: graphImg, alt: 'Portfolio Performance Fullscreen Chart', icon: 'fa-image', caption: 'Trend Reversal Detection: Visualizing portfolio-wide Revenue vs. Orders to spot efficiency gaps immediately.' },
+            { type: 'image', src: dataImg, alt: 'Portfolio Summary KPI Dashboard', icon: 'fa-table', bgGray: true, caption: 'Portfolio Command Center: Aggregated view of $61M+ revenue and profit margins across 400+ products.' },
+            { type: 'image', src: productSelectionImg, alt: 'Product Selection View', icon: 'fa-chart-line', caption: 'Granular SKU Management: The interface for selecting and isolating specific products from the catalog for deep-dive analysis.' },
             { type: 'image', src: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/695d806f98fa6c3734373117/f4cb576a9_Untitled12.jpg', alt: 'Product Analysis', icon: 'fa-layer-group', bgGray: true, caption: 'Profitability Drill-Down: Analyzing specific product margins against Ad Spend and CPA trends over time.' },
             { type: 'image', src: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/695d806f98fa6c3734373117/4315236d0_Untitled13.jpg', alt: 'Monthly Performance Breakdown', icon: 'fa-chart-bar', caption: 'Performance Metrics: Real-time tracking of ad spend efficiency and conversion rates across all months.' }
           ]}

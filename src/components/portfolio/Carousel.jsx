@@ -90,7 +90,7 @@ export default function Carousel({ carouselId, slides, contextTitle, contextDesc
               slide.bgGray ? 'bg-gray-200' : 'bg-gray-100'
             }`}
           >
-            <div className="h-[500px] w-full p-8 md:p-10 flex items-center justify-center relative">
+            <div className="h-[380px] w-full p-4 md:p-5 flex items-center justify-center relative">
               <div className="relative w-full h-full bg-white rounded-lg shadow-sm border border-gray-100 flex items-center justify-center overflow-hidden">
                 <img
                   src={slide.src}
