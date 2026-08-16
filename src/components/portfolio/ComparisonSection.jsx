@@ -11,7 +11,8 @@ export default function ComparisonSection({
   solutionDescription,
   control,
   variant,
-  stats
+  resultsImage,
+  resultsCaption
 }) {
   const sides = [control, variant];
 
@@ -75,14 +76,22 @@ export default function ComparisonSection({
         ))}
       </div>
 
-      {stats && stats.length > 0 && (
-        <div className="bg-white border border-gray-100 rounded-xl grid grid-cols-2 md:grid-cols-4 divide-x divide-y md:divide-y-0 divide-gray-100">
-          {stats.map((stat, idx) => (
-            <div key={idx} className="px-4 py-6 text-center">
-              <div className="text-2xl font-bold text-indigo-600 mb-1">{stat.value}</div>
-              <div className="text-xs text-gray-500">{stat.label}</div>
+      {resultsImage && (
+        <div className="bg-gray-50 rounded-xl border border-gray-100 overflow-hidden">
+          <div className="px-5 py-3 border-b border-gray-100 bg-white">
+            <span className="text-sm font-semibold text-gray-800">Experiment Results So Far</span>
+          </div>
+          <ZoomableImage
+            src={resultsImage}
+            alt="Experiment results so far"
+            className="w-full bg-white p-4"
+            imgClassName="w-full h-auto object-contain"
+          />
+          {resultsCaption && (
+            <div className="px-6 py-4 text-center border-t border-gray-100 bg-white">
+              <p className="text-sm font-medium text-gray-700">{resultsCaption}</p>
             </div>
-          ))}
+          )}
         </div>
       )}
     </section>

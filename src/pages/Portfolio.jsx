@@ -8,6 +8,7 @@ import controlLanding from '../assets/project03/control-landing.png';
 import controlOrder from '../assets/project03/control-order.png';
 import variantLanding from '../assets/project03/variant-landing.png';
 import variantOrder from '../assets/project03/variant-order.png';
+import experimentResultsImg from '../assets/project03/experiment-results.png';
 import graphImg from '../assets/project01/graph.png';
 import dataImg from '../assets/project01/data.png';
 import productSelectionImg from '../assets/project01/product-selection.png';
@@ -79,7 +80,8 @@ export default function PortfolioPage() {
             landingImg: variantLanding,
             orderImg: variantOrder
           }}
-          stats={[]}
+          resultsImage={experimentResultsImg}
+          resultsCaption="11 days in, the Variant is showing a +63.34% lift in conversion rate over the Control (6.47% → 10.57%) — but confidence is still at 0%, so this is directional, not conclusive yet."
         />
       </main>
 
