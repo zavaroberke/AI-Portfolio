@@ -27,13 +27,13 @@ export default function ComparisonSection({
       {(contextTitle || contextDescription) && (
         <div className="bg-white border border-gray-100 rounded-xl p-8 md:p-10 mb-8">
           <div className="inline-block px-3 py-1 bg-gray-100 text-xs font-semibold rounded-full mb-4">THE CONTEXT</div>
-          {contextTitle && <h3 className="text-xl font-medium mb-3">{contextTitle}</h3>}
-          {contextDescription && <p className="text-gray-600 leading-relaxed">{contextDescription}</p>}
+          {contextTitle && <h3 className="text-[19px] font-medium mb-3">{contextTitle}</h3>}
+          {contextDescription && <p className="text-[15px] text-gray-600 leading-relaxed">{contextDescription}</p>}
 
           {(solutionTitle || solutionDescription) && (
             <>
-              {solutionTitle && <h3 className="text-xl font-medium mb-3 mt-8">{solutionTitle}</h3>}
-              {solutionDescription && <p className="text-gray-600 leading-relaxed">{solutionDescription}</p>}
+              {solutionTitle && <h3 className="text-[19px] font-medium mb-3 mt-8">{solutionTitle}</h3>}
+              {solutionDescription && <p className="text-[15px] text-gray-600 leading-relaxed">{solutionDescription}</p>}
             </>
           )}
         </div>

@@ -68,12 +68,12 @@ export default function Carousel({ carouselId, slides, contextTitle, contextDesc
         <div className="min-w-full p-12 md:p-16 flex flex-col justify-center items-start snap-center bg-white">
           <div className="w-full">
             <div className="inline-block px-3 py-1 bg-gray-100 text-xs font-semibold rounded-full mb-4">THE CONTEXT</div>
-            <h3 className="text-lg font-medium mb-4">{contextTitle}</h3>
-            <p className="text-sm text-gray-600 mb-8 leading-relaxed">
+            <h3 className="text-[19px] font-medium mb-4">{contextTitle}</h3>
+            <p className="text-[15px] text-gray-600 mb-8 leading-relaxed">
               {contextDescription}
             </p>
-            <h3 className="text-lg font-medium mb-4">{solutionTitle}</h3>
-            <p className="text-sm text-gray-600 leading-relaxed">
+            <h3 className="text-[19px] font-medium mb-4">{solutionTitle}</h3>
+            <p className="text-[15px] text-gray-600 leading-relaxed">
               {solutionDescription}
             </p>
           </div>
